@@ -1,6 +1,6 @@
 # `<sequence/>` Task
 
-The __`sequence`__ task is identical to the [`parallel`](parallel) task with the exception that it executes all targets sequentially instead of in parallel.  By itself, this task serves no purpose and its primary use is as a nested element within a `<parallel>` task.
+The __`sequence`__ task is identical to the [`parallel`](parallel--task) task with the exception that it executes all targets sequentially instead of in parallel.  By itself, this task serves no purpose and its primary use is as a nested element within a `<parallel>` task.
 
 The task has the following attributes (there are no required attributes):
 
@@ -28,4 +28,4 @@ A simple example that calls three targets in sequence.  This is identical to usi
     <pcall target="target_charlie" unless="${some_condition"/>
 </sequence>
 ```
-See the [parallel task](parallel--task) page for more examples.
+See the [parallel task](parallel--task#Examples) page for more examples.
