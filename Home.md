@@ -17,35 +17,9 @@ The primary focus of pNAnt is to add the ability to run multiple build targets i
 ## Tasks
 The following tasks have been added:
 
-* [`<parallel/>`](#parallel): Specifies targets to run in parallel
-* [`<sequence/>`](#sequence): Specifies targets to tun in sequence
-* [`<mutex/>`](#mutex): Wraps a block of tasks in a mutual-exclusion lock
-
-### `<parallel/>`
-
-The __`parallel`__ task is the primary addition made by pNAnt.  This task allows you to call multiple targets simultaneously.
-The task has the following attributes (there are no required attributes):
-
-##### Optional Attributes:
-* __`name`__: Allows you to give a name to the task.  This serves both to increase build script readability and is also used by pNAnt when logging to the console.  
-* __`description`__: Allows you to describe this task to improve buildscript readability.  Unlike `name`, the value of this attribute is ignored by pNAnt.  
-* __`forceSequential`__: A boolean value that, when evaluated to `true`, foreces this `parallal` task to execute each target in order, rather than in parallel, thereby disabling any parallalization.  This is useful if you would like to run targets in parallel only under certain circumstances.  _The default value is `false`, obviously_.  
-* __`cacophony`__: A boolean value that, when evaluated to `true`, makes all children of this `parallel` task output their log messages immediately as they happen.  See below for more information about cacophony logging.  The use of this attribute is not recommended.  _The default value is `false`_.  
-* __`if`__: Same as the `if` attrubute of other NAnt tasks.
-* __`unless`__: Same as the `unless` attrubute of other NAnt tasks.
-
-#### Nested Elements
-The `parallel` task supports three nested element types which are used to specify the actions that should be performed in parallel:
-
-#### __`<pcall>`__
-The `pcall` element is the the most important element within the `<parallel>`' task.  It specifies a target to perform in parallel.  The `pcall` element has one required attrubute, __`target`__, which specifies the name of the target.  In addition, the __`if`__ and __`unless`__ attributes are supported and behave as expected.
-
-__Examples:__
->`<pcall target="target_name"/>`  
->`<pcall target="${target_name}" if="${something}" unless="${something_else}/>`
-
-#### __`<sequence>`__
-The `sequence` task specifies targets that are to be run in sequence, but the sequence as a whole can be run in parallel with with other children on this __`<parallel>`__
+* [`<parallel/>`](parallel--task): Specifies targets to run in parallel
+* [`<sequence/>`](sequence--task): Specifies targets to tun in sequence
+* [`<mutex/>`](mutex--task): Wraps a block of tasks in a mutual-exclusion lock
 
 License
 -------
