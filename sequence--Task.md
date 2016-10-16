@@ -28,4 +28,4 @@ A simple example that calls three targets in sequence.  This is identical to usi
     <pcall target="target_charlie" unless="${some_condition"/>
 </sequence>
 ```
-See the [parallel task](parallel--task#Examples) page for more examples.
+See the [parallel task](parallel--task#examples) page for more examples.
