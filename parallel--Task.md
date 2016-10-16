@@ -23,7 +23,7 @@ The `parallel` task supports three nested element types which are used to specif
 The `pcall` element is the the most important element within the `<parallel>`' task.  It specifies a target to perform in parallel.  The `pcall` element has one required attrubute, __`target`__, which specifies the name of the target.  In addition, the __`if`__ and __`unless`__ attributes are supported and behave as expected.
 
 #### __`<sequence>`__
-The `sequence` task specifies targets that are to be run in sequence, but the sequence as a whole can be run in parallel with other children on this __`<parallel>`__.  See the (examples section)[#examples] below and the (sequence) page for more information.
+The `sequence` task specifies targets that are to be run in sequence, but the sequence as a whole can be run in parallel with other children on this __`<parallel>`__.  See the [examples section](#examples) below and the (sequence) page for more information.
 
 #### __`<parallel/>`__
 A `parallel` task can contain other nested `parallel` tasks.  This serves no direct purpose other than to allow for logical groupings in the build script.  All targets within a nested parallel are executed at the same time as the `pcall`s in the parent task.
@@ -54,7 +54,7 @@ The following shows the use of the nested `sequence` task.  In this example, Tar
 </parallel>
 ```
 
-Sequence tasks can themselves have `parallel` and `sequence` tasks within them.  Here is a more complicated example:
+Sequence tasks can themselves have `parallel` and `sequence` tasks within them.  Here is a more complicated example.  In this examples, all the "X" targets will start at the same time and all of the "Y" targets will start simultaneously once X3 finishes.
 
 ```
 <parallel>
