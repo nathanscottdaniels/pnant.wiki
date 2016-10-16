@@ -12,7 +12,7 @@ The task has the following attributes (there are no required attributes):
 * __'failonerror`__: Same as the `failonerror` of other NAnt tasks.
 
 ## Nested Elements
-The `sequence` task supports three nested element types which are used to specify the actions that should be performed in sequence.  See the [parallel task](parallel_task) page for more details on these elements.
+The `sequence` task supports three nested element types which are used to specify the actions that should be performed in sequence.  See the [parallel task](parallel--task) page for more details on these elements.
 
 * `<pcall/>`
 * `<sequence/>`
@@ -28,4 +28,4 @@ A simple example that calls three targets in sequence.  This is identical to usi
     <pcall target="target_charlie" unless="${some_condition"/>
 </sequence>
 ```
-See the [parallel task](parallel_task) page for more examples.
+See the [parallel task](parallel--task) page for more examples.
