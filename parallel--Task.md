@@ -7,7 +7,7 @@ The task has the following attributes (there are no required attributes):
 * __`name`__: Allows you to give a name to the task.  This serves both to increase build script readability and is also used by pNAnt when logging to the console.  
 * __`description`__: Allows you to describe this task to improve buildscript readability.  Unlike `name`, the value of this attribute is ignored by pNAnt.  
 * __`forceSequential`__: A boolean value that, when evaluated to `true`, foreces this `parallal` task to execute each target in order, rather than in parallel, thereby disabling any parallalization.  This is useful if you would like to run targets in parallel only under certain circumstances.  _The default value is `false`, obviously_.  
-* __`cacophony`__: A boolean value that, when evaluated to `true`, makes all children of this `parallel` task output their log messages immediately as they happen.  See below for more information about cacophony logging.  The use of this attribute is not recommended.  _The default value is `false`_.  
+* __`cacophony`__: A boolean value that, when evaluated to `true`, makes all children of this `parallel` task output their log messages immediately as they happen.  See [here](Logging-Parallel-Activities) for more information about cacophony logging.  The use of this attribute is not recommended.  _The default value is `false`_.  
 * __`if`__: Same as the `if` attrubute of other NAnt tasks.
 * __`unless`__: Same as the `unless` attrubute of other NAnt tasks.
 * __'failonerror`__: Same as the `failonerror` of other NAnt tasks.
