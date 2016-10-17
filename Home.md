@@ -21,9 +21,27 @@ The following tasks have been added:
 * [`<sequence/>`](sequence--task): Specifies targets to tun in sequence
 * [`<mutex/>`](mutex--task): Wraps a block of tasks in a mutual-exclusion lock
 
-License
--------
-Copyright (C) 2016 Nathan Daniels
+## Property Scope
+No longer are all properties globally scoped.  Properties can now have one of three scopes:
+* `global`: Visible to all targets, projects, and threads
+* `thread`: Visible to all targets and projects in the current thread and child threads.
+* `target`: Visible only to the target in which it is declared.
+
+See the [Property Scope](property-scope) page for more information.
+
+## Logging Changes
+See [Logging Parallel Activities](logging-parallel-activities) for information on how logging works when dealing with multiple threads.
+
+## Breaking Changes
+pNAnt now requires .NET Framework 4.6.  I am sorry.
+
+Any existing NAnt build files will work perfectly fine with pNAnt.
+
+Plugins that were written for NAnt _might_ work without recompilation, however it is unlikely.  Changes were made to the NAnt API that will require any custom tasks or functions to be modified slightly.  No (non-deprecated) functionality was removed but method signatures were changed.
+
+# License
+
+Copyright (C) 2016 Nathan Daniels  
 Original NAnt Copyright (C) 2001-2012 Gerry Shaw
 
 This program is free software; you can redistribute it and/or modify
